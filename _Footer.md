@@ -1,0 +1,1 @@
+The Tango Framework is free to use. Feel free to give credit.
